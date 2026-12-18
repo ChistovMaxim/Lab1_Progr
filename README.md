@@ -1,17 +1,20 @@
-ЛР1
+## Сборка и запуск
 
-Сборка и запуск. 
+Для сборки проекта необходимы CMake версии 3.16 или выше и компилятор с C++17.
 
-bash
-```
+Все команды выполняются из корневой директории.
+
+### Windows (MinGW, Git Bash)
+
+```bash
 cmake -S . -B build -G "MinGW Makefiles"
 cmake --build build
 ./build/lab1.exe
 ```
 
-## Linux, GCC
+### Linux (GCC)
 
-```
+```bash
 cmake -S . -B build
 cmake --build build
 ./build/lab1
